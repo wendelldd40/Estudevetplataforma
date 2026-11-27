@@ -1,0 +1,7 @@
+Black Friday EstudeVet Pro (até terça, 01/12, 23h59 de Brasília)
+
+1. Suba index.html e og-black-friday.png na raiz de www.estudevet.com.br.
+2. Os links de Black Friday da Cakto já estão na página:
+   Pasta Vet R$ 27 (3bhk8dg), Precificação R$ 37 (3fx5gae), Orçamento R$ 27 (75gwzwz), Kit R$ 67 (pqhtqtu).
+3. Na quarta (02/12) a página volta sozinha aos preços e links normais.
+   Depois disso, desative as 4 ofertas de Black Friday na Cakto.
